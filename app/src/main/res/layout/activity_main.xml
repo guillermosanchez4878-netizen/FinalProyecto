@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#0B1020"
+    tools:context=".MainActivity">
+
+    <!-- TITULO -->
+    <TextView
+        android:id="@+id/txtTitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hola, estoy aquí para escucharte 💜"
+        android:textColor="#FFFFFF"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:padding="20dp"/>
+
+    <!-- MENSAJE -->
+    <TextView
+        android:id="@+id/txtMensaje"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="¿Cómo te sientes hoy?"
+        android:textColor="#B8B8B8"
+        android:textSize="18sp"
+        android:layout_marginBottom="40dp"/>
+
+    <!-- CONTENEDOR ASISTENTE -->
+    <FrameLayout
+        android:layout_width="300dp"
+        android:layout_height="300dp"
+        android:layout_marginBottom="30dp">
+
+        <!-- PARTICULAS -->
+        <ImageView
+            android:id="@+id/imgParticulas"
+            android:layout_width="300dp"
+            android:layout_height="300dp"
+            android:src="@drawable/particulas"/>
+
+        <!-- CIRCULO -->
+        <ImageView
+            android:id="@+id/imgCirculo"
+            android:layout_width="220dp"
+            android:layout_height="220dp"
+            android:layout_gravity="center"
+            android:src="@drawable/circulo_glow"/>
+
+        <!-- OJO IZQUIERDO -->
+        <View
+            android:id="@+id/ojoIzq"
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:layout_gravity="center"
+            android:layout_marginEnd="60dp"
+            android:layout_marginBottom="20dp"
+            android:background="@drawable/ojo"/>
+
+        <!-- OJO DERECHO -->
+        <View
+            android:id="@+id/ojoDer"
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:layout_gravity="center"
+            android:layout_marginStart="60dp"
+            android:layout_marginBottom="20dp"
+            android:background="@drawable/ojo"/>
+
+        <!-- BOCA -->
+        <View
+            android:id="@+id/boca"
+            android:layout_width="55dp"
+            android:layout_height="20dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="55dp"
+            android:background="@drawable/boca"/>
+
+    </FrameLayout>
+    <!-- BOTON HABLAR -->
+    <Button
+        android:id="@+id/btnHablar"
+        android:layout_width="220dp"
+        android:layout_height="60dp"
+        android:text="Hablar conmigo"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#7B2FF7"
+        android:layout_marginTop="20dp"/>
+    <Button
+        android:id="@+id/btnCalendario"
+        android:layout_width="220dp"
+        android:layout_height="60dp"
+        android:text="Calendario Emocional"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#3B82F6"
+        android:layout_marginTop="20dp"/>
+    <!-- BOTON SOS -->
+    <Button
+        android:id="@+id/btnSOS"
+        android:layout_width="220dp"
+        android:layout_height="60dp"
+        android:text="EMERGENCIA SOS"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#FF3B5C"
+        android:layout_marginTop="20dp"/>
+
+</LinearLayout>

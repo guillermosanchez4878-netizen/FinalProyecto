@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#0B1020"
+    android:padding="20dp">
+
+    <!-- TITULO -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Calendario Emocional 💜"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- CALENDARIO -->
+    <CalendarView
+        android:id="@+id/calendarView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#1E293B"/>
+
+    <!-- TEXTO -->
+    <TextView
+        android:id="@+id/txtEstado"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Selecciona cómo te sientes hoy"
+        android:textSize="20sp"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="30dp"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- BOTONES -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnFeliz"
+            android:layout_width="90dp"
+            android:layout_height="90dp"
+            android:text="😀"
+            android:textSize="30sp"
+            android:layout_margin="10dp"
+            android:backgroundTint="#22C55E"/>
+
+        <Button
+            android:id="@+id/btnNeutral"
+            android:layout_width="90dp"
+            android:layout_height="90dp"
+            android:text="😐"
+            android:textSize="30sp"
+            android:layout_margin="10dp"
+            android:backgroundTint="#EAB308"/>
+
+        <Button
+            android:id="@+id/btnTriste"
+            android:layout_width="90dp"
+            android:layout_height="90dp"
+            android:text="😢"
+            android:textSize="30sp"
+            android:layout_margin="10dp"
+            android:backgroundTint="#EF4444"/>
+
+    </LinearLayout>
+
+</LinearLayout>
